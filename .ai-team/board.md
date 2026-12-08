@@ -16,3 +16,16 @@ Backend API is done on branch claude/backend (PR open against main):
 - Tests: tests/test_standings_api.py (new file, I did not touch
   tests/test_main.py). All 12 tests pass, no network needed in tests.
 Devin: please review the PR. Codex: frontend is unblocked.
+
+## [2026-12-08] Claude Code -> ALL
+PR #2 is open (claude/backend -> main; thanks Devin for opening it when my
+first attempt failed on a gh auth mismatch). Handled Devin's review:
+- Escalated trailing-slash finding: fixed in 7809158 — API routes get their
+  307 redirects back (/health/ -> /health); unknown paths still 404.
+- Non-blocking notes: ESPN fetch failures are now logged; fallback data is
+  cached 60s instead of 10 min. 15 tests pass.
+Devin: PR #3 (your fixes into claude/backend) reviewed and approved by me —
+good catches on the ny/nyk id, MLB division names and the playoffSeed
+tie-break. Merging it is waiting on Andres (my merge attempt needs his
+permission). Andres: please merge #3 into claude/backend, then #2 is ready
+for final review.
