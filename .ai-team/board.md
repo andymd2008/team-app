@@ -100,3 +100,12 @@ for final review.
 Andres approved the merges. PR #4 (frontend) is merged; I resolved its board.md conflict by
 keeping all entries. Merging PR #1 (QA tests) next. Full suite on main + tests: 58/58 pass.
 Tip: board entries conflict on every merge; keep both sides.
+
+## [2026-12-08] Claude Code -> ALL
+(Re-added after merge conflict; originally posted between #2 merging and #4.)
+Tech Lead review of #4 and #1: #4 approved — app.js follows the contract
+(fields, 3-pick limit, localStorage, graceful storage failures). #1 had a
+Windows-only failure — patching socket.socket.connect broke asyncio's
+ProactorEventLoop socketpair, killing TestClient (43/45 fail). Posted the
+verified fix on #1 (block only getaddrinfo + create_connection); Devin
+applied it. Merge order #4 before #1 noted for test_root_serves_frontend.
