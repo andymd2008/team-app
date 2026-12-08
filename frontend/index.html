@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Sports Standings Tracker</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="page-header">
+      <h1>Sports Standings Tracker</h1>
+      <div class="update-controls">
+        <p id="updated">Last updated: <span>—</span></p>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+    </header>
+    <p id="status" role="status"></p>
+    <div id="leagues"></div>
+  </main>
+  <template id="league-template">
+    <section class="league">
+      <header class="league-header">
+        <h2></h2>
+        <details class="picker">
+          <summary>Pick teams</summary>
+          <fieldset>
+            <legend>Choose up to 3 teams</legend>
+            <div class="options"></div>
+          </fieldset>
+        </details>
+      </header>
+      <p class="league-status" role="status"></p>
+      <div class="cards"></div>
+    </section>
+  </template>
+  <template id="card-template">
+    <article class="card">
+      <p class="division"></p>
+      <h3></h3>
+      <dl>
+        <div><dt>Record</dt><dd class="record"></dd></div>
+        <div><dt>Win %</dt><dd class="pct"></dd></div>
+        <div><dt>Division rank</dt><dd class="rank"></dd></div>
+      </dl>
+    </article>
+  </template>
+</body>
+</html>
