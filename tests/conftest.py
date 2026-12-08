@@ -20,8 +20,9 @@ def _blocked(*args, **kwargs):
 @pytest.fixture(autouse=True)
 def no_network(monkeypatch):
     """Fail every outbound connection so the backend must use the sample data."""
-    monkeypatch.setattr(socket.socket, "connect", _blocked)
-    monkeypatch.setattr(socket.socket, "connect_ex", _blocked)
+    # Do not patch socket.socket.connect: on Windows, asyncio's event loop
+    # creates a loopback socketpair via connect(). Blocking name resolution
+    # and create_connection is enough to stop any real outbound fetch.
     monkeypatch.setattr(socket, "create_connection", _blocked)
     monkeypatch.setattr(socket, "getaddrinfo", _blocked)
 
