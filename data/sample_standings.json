@@ -14,7 +14,7 @@
         "division_rank": 1
       },
       {
-        "id": "nyk",
+        "id": "ny",
         "name": "New York Knicks",
         "wins": 15,
         "losses": 10,
@@ -642,7 +642,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "AL East",
+        "division": "American League East",
         "division_rank": 1
       },
       {
@@ -652,7 +652,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "AL East",
+        "division": "American League East",
         "division_rank": 2
       },
       {
@@ -662,7 +662,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "AL East",
+        "division": "American League East",
         "division_rank": 3
       },
       {
@@ -672,7 +672,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "AL East",
+        "division": "American League East",
         "division_rank": 4
       },
       {
@@ -682,7 +682,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "AL East",
+        "division": "American League East",
         "division_rank": 5
       },
       {
@@ -692,7 +692,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "AL Central",
+        "division": "American League Central",
         "division_rank": 1
       },
       {
@@ -702,7 +702,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "AL Central",
+        "division": "American League Central",
         "division_rank": 2
       },
       {
@@ -712,7 +712,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "AL Central",
+        "division": "American League Central",
         "division_rank": 3
       },
       {
@@ -722,7 +722,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "AL Central",
+        "division": "American League Central",
         "division_rank": 4
       },
       {
@@ -732,7 +732,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "AL Central",
+        "division": "American League Central",
         "division_rank": 5
       },
       {
@@ -742,7 +742,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "AL West",
+        "division": "American League West",
         "division_rank": 1
       },
       {
@@ -752,7 +752,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "AL West",
+        "division": "American League West",
         "division_rank": 2
       },
       {
@@ -762,7 +762,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "AL West",
+        "division": "American League West",
         "division_rank": 3
       },
       {
@@ -772,7 +772,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "AL West",
+        "division": "American League West",
         "division_rank": 4
       },
       {
@@ -782,7 +782,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "AL West",
+        "division": "American League West",
         "division_rank": 5
       },
       {
@@ -792,7 +792,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "NL East",
+        "division": "National League East",
         "division_rank": 1
       },
       {
@@ -802,7 +802,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "NL East",
+        "division": "National League East",
         "division_rank": 2
       },
       {
@@ -812,7 +812,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "NL East",
+        "division": "National League East",
         "division_rank": 3
       },
       {
@@ -822,7 +822,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "NL East",
+        "division": "National League East",
         "division_rank": 4
       },
       {
@@ -832,7 +832,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "NL East",
+        "division": "National League East",
         "division_rank": 5
       },
       {
@@ -842,7 +842,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "NL Central",
+        "division": "National League Central",
         "division_rank": 1
       },
       {
@@ -852,7 +852,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "NL Central",
+        "division": "National League Central",
         "division_rank": 2
       },
       {
@@ -862,7 +862,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "NL Central",
+        "division": "National League Central",
         "division_rank": 3
       },
       {
@@ -872,7 +872,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "NL Central",
+        "division": "National League Central",
         "division_rank": 4
       },
       {
@@ -882,7 +882,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "NL Central",
+        "division": "National League Central",
         "division_rank": 5
       },
       {
@@ -892,7 +892,7 @@
         "losses": 67,
         "ties": 0,
         "pct": 0.586,
-        "division": "NL West",
+        "division": "National League West",
         "division_rank": 1
       },
       {
@@ -902,7 +902,7 @@
         "losses": 74,
         "ties": 0,
         "pct": 0.543,
-        "division": "NL West",
+        "division": "National League West",
         "division_rank": 2
       },
       {
@@ -912,7 +912,7 @@
         "losses": 79,
         "ties": 0,
         "pct": 0.512,
-        "division": "NL West",
+        "division": "National League West",
         "division_rank": 3
       },
       {
@@ -922,7 +922,7 @@
         "losses": 86,
         "ties": 0,
         "pct": 0.469,
-        "division": "NL West",
+        "division": "National League West",
         "division_rank": 4
       },
       {
@@ -932,7 +932,7 @@
         "losses": 94,
         "ties": 0,
         "pct": 0.42,
-        "division": "NL West",
+        "division": "National League West",
         "division_rank": 5
       }
     ]
