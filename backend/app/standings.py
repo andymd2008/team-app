@@ -73,7 +73,8 @@ def _parse_espn(data: dict[str, Any]) -> list[dict[str, Any]]:
             return
         division = node.get("name") or node.get("displayName") or ""
         parsed = [_parse_entry(entry, division) for entry in entries]
-        parsed.sort(key=lambda t: t["pct"], reverse=True)
+        # ESPN entries are unordered; playoffSeed applies the official tiebreakers.
+        parsed.sort(key=lambda t: (-t["pct"], t.pop("_seed")))
         for rank, team in enumerate(parsed, 1):
             team["division_rank"] = rank
         teams.extend(parsed)
@@ -108,6 +109,7 @@ def _parse_entry(entry: dict[str, Any], division: str) -> dict[str, Any]:
         "ties": ties,
         "pct": round(float(pct), 3),
         "division": division,
+        "_seed": float(stats.get("playoffSeed", float("inf"))),
     }
 
 
