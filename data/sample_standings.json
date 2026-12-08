@@ -1,0 +1,940 @@
+{
+  "nba": {
+    "league": "nba",
+    "updated": "2026-12-08T00:00:00Z",
+    "teams": [
+      {
+        "id": "bos",
+        "name": "Boston Celtics",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Atlantic",
+        "division_rank": 1
+      },
+      {
+        "id": "nyk",
+        "name": "New York Knicks",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Atlantic",
+        "division_rank": 2
+      },
+      {
+        "id": "phi",
+        "name": "Philadelphia 76ers",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Atlantic",
+        "division_rank": 3
+      },
+      {
+        "id": "tor",
+        "name": "Toronto Raptors",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Atlantic",
+        "division_rank": 4
+      },
+      {
+        "id": "bkn",
+        "name": "Brooklyn Nets",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Atlantic",
+        "division_rank": 5
+      },
+      {
+        "id": "cle",
+        "name": "Cleveland Cavaliers",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Central",
+        "division_rank": 1
+      },
+      {
+        "id": "mil",
+        "name": "Milwaukee Bucks",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Central",
+        "division_rank": 2
+      },
+      {
+        "id": "ind",
+        "name": "Indiana Pacers",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Central",
+        "division_rank": 3
+      },
+      {
+        "id": "det",
+        "name": "Detroit Pistons",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Central",
+        "division_rank": 4
+      },
+      {
+        "id": "chi",
+        "name": "Chicago Bulls",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Central",
+        "division_rank": 5
+      },
+      {
+        "id": "orl",
+        "name": "Orlando Magic",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Southeast",
+        "division_rank": 1
+      },
+      {
+        "id": "mia",
+        "name": "Miami Heat",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Southeast",
+        "division_rank": 2
+      },
+      {
+        "id": "atl",
+        "name": "Atlanta Hawks",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Southeast",
+        "division_rank": 3
+      },
+      {
+        "id": "cha",
+        "name": "Charlotte Hornets",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Southeast",
+        "division_rank": 4
+      },
+      {
+        "id": "wsh",
+        "name": "Washington Wizards",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Southeast",
+        "division_rank": 5
+      },
+      {
+        "id": "okc",
+        "name": "Oklahoma City Thunder",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Northwest",
+        "division_rank": 1
+      },
+      {
+        "id": "den",
+        "name": "Denver Nuggets",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Northwest",
+        "division_rank": 2
+      },
+      {
+        "id": "min",
+        "name": "Minnesota Timberwolves",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Northwest",
+        "division_rank": 3
+      },
+      {
+        "id": "por",
+        "name": "Portland Trail Blazers",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Northwest",
+        "division_rank": 4
+      },
+      {
+        "id": "utah",
+        "name": "Utah Jazz",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Northwest",
+        "division_rank": 5
+      },
+      {
+        "id": "gs",
+        "name": "Golden State Warriors",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Pacific",
+        "division_rank": 1
+      },
+      {
+        "id": "lac",
+        "name": "LA Clippers",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Pacific",
+        "division_rank": 2
+      },
+      {
+        "id": "lal",
+        "name": "Los Angeles Lakers",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Pacific",
+        "division_rank": 3
+      },
+      {
+        "id": "sac",
+        "name": "Sacramento Kings",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Pacific",
+        "division_rank": 4
+      },
+      {
+        "id": "phx",
+        "name": "Phoenix Suns",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Pacific",
+        "division_rank": 5
+      },
+      {
+        "id": "hou",
+        "name": "Houston Rockets",
+        "wins": 18,
+        "losses": 7,
+        "ties": 0,
+        "pct": 0.72,
+        "division": "Southwest",
+        "division_rank": 1
+      },
+      {
+        "id": "mem",
+        "name": "Memphis Grizzlies",
+        "wins": 15,
+        "losses": 10,
+        "ties": 0,
+        "pct": 0.6,
+        "division": "Southwest",
+        "division_rank": 2
+      },
+      {
+        "id": "dal",
+        "name": "Dallas Mavericks",
+        "wins": 12,
+        "losses": 13,
+        "ties": 0,
+        "pct": 0.48,
+        "division": "Southwest",
+        "division_rank": 3
+      },
+      {
+        "id": "sa",
+        "name": "San Antonio Spurs",
+        "wins": 10,
+        "losses": 15,
+        "ties": 0,
+        "pct": 0.4,
+        "division": "Southwest",
+        "division_rank": 4
+      },
+      {
+        "id": "no",
+        "name": "New Orleans Pelicans",
+        "wins": 7,
+        "losses": 18,
+        "ties": 0,
+        "pct": 0.28,
+        "division": "Southwest",
+        "division_rank": 5
+      }
+    ]
+  },
+  "nfl": {
+    "league": "nfl",
+    "updated": "2026-12-08T00:00:00Z",
+    "teams": [
+      {
+        "id": "buf",
+        "name": "Buffalo Bills",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "AFC East",
+        "division_rank": 1
+      },
+      {
+        "id": "mia",
+        "name": "Miami Dolphins",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "AFC East",
+        "division_rank": 2
+      },
+      {
+        "id": "nyj",
+        "name": "New York Jets",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "AFC East",
+        "division_rank": 3
+      },
+      {
+        "id": "ne",
+        "name": "New England Patriots",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "AFC East",
+        "division_rank": 4
+      },
+      {
+        "id": "bal",
+        "name": "Baltimore Ravens",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "AFC North",
+        "division_rank": 1
+      },
+      {
+        "id": "pit",
+        "name": "Pittsburgh Steelers",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "AFC North",
+        "division_rank": 2
+      },
+      {
+        "id": "cin",
+        "name": "Cincinnati Bengals",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "AFC North",
+        "division_rank": 3
+      },
+      {
+        "id": "cle",
+        "name": "Cleveland Browns",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "AFC North",
+        "division_rank": 4
+      },
+      {
+        "id": "hou",
+        "name": "Houston Texans",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "AFC South",
+        "division_rank": 1
+      },
+      {
+        "id": "jax",
+        "name": "Jacksonville Jaguars",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "AFC South",
+        "division_rank": 2
+      },
+      {
+        "id": "ind",
+        "name": "Indianapolis Colts",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "AFC South",
+        "division_rank": 3
+      },
+      {
+        "id": "ten",
+        "name": "Tennessee Titans",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "AFC South",
+        "division_rank": 4
+      },
+      {
+        "id": "kc",
+        "name": "Kansas City Chiefs",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "AFC West",
+        "division_rank": 1
+      },
+      {
+        "id": "lac",
+        "name": "Los Angeles Chargers",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "AFC West",
+        "division_rank": 2
+      },
+      {
+        "id": "den",
+        "name": "Denver Broncos",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "AFC West",
+        "division_rank": 3
+      },
+      {
+        "id": "lv",
+        "name": "Las Vegas Raiders",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "AFC West",
+        "division_rank": 4
+      },
+      {
+        "id": "phi",
+        "name": "Philadelphia Eagles",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "NFC East",
+        "division_rank": 1
+      },
+      {
+        "id": "wsh",
+        "name": "Washington Commanders",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "NFC East",
+        "division_rank": 2
+      },
+      {
+        "id": "dal",
+        "name": "Dallas Cowboys",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "NFC East",
+        "division_rank": 3
+      },
+      {
+        "id": "nyg",
+        "name": "New York Giants",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "NFC East",
+        "division_rank": 4
+      },
+      {
+        "id": "det",
+        "name": "Detroit Lions",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "NFC North",
+        "division_rank": 1
+      },
+      {
+        "id": "gb",
+        "name": "Green Bay Packers",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "NFC North",
+        "division_rank": 2
+      },
+      {
+        "id": "min",
+        "name": "Minnesota Vikings",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "NFC North",
+        "division_rank": 3
+      },
+      {
+        "id": "chi",
+        "name": "Chicago Bears",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "NFC North",
+        "division_rank": 4
+      },
+      {
+        "id": "tb",
+        "name": "Tampa Bay Buccaneers",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "NFC South",
+        "division_rank": 1
+      },
+      {
+        "id": "atl",
+        "name": "Atlanta Falcons",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "NFC South",
+        "division_rank": 2
+      },
+      {
+        "id": "no",
+        "name": "New Orleans Saints",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "NFC South",
+        "division_rank": 3
+      },
+      {
+        "id": "car",
+        "name": "Carolina Panthers",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "NFC South",
+        "division_rank": 4
+      },
+      {
+        "id": "sf",
+        "name": "San Francisco 49ers",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pct": 0.769,
+        "division": "NFC West",
+        "division_rank": 1
+      },
+      {
+        "id": "lar",
+        "name": "Los Angeles Rams",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pct": 0.615,
+        "division": "NFC West",
+        "division_rank": 2
+      },
+      {
+        "id": "sea",
+        "name": "Seattle Seahawks",
+        "wins": 6,
+        "losses": 6,
+        "ties": 1,
+        "pct": 0.5,
+        "division": "NFC West",
+        "division_rank": 3
+      },
+      {
+        "id": "ari",
+        "name": "Arizona Cardinals",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pct": 0.308,
+        "division": "NFC West",
+        "division_rank": 4
+      }
+    ]
+  },
+  "mlb": {
+    "league": "mlb",
+    "updated": "2026-12-08T00:00:00Z",
+    "teams": [
+      {
+        "id": "nyy",
+        "name": "New York Yankees",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "AL East",
+        "division_rank": 1
+      },
+      {
+        "id": "bal",
+        "name": "Baltimore Orioles",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "AL East",
+        "division_rank": 2
+      },
+      {
+        "id": "bos",
+        "name": "Boston Red Sox",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "AL East",
+        "division_rank": 3
+      },
+      {
+        "id": "tb",
+        "name": "Tampa Bay Rays",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "AL East",
+        "division_rank": 4
+      },
+      {
+        "id": "tor",
+        "name": "Toronto Blue Jays",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "AL East",
+        "division_rank": 5
+      },
+      {
+        "id": "cle",
+        "name": "Cleveland Guardians",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "AL Central",
+        "division_rank": 1
+      },
+      {
+        "id": "min",
+        "name": "Minnesota Twins",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "AL Central",
+        "division_rank": 2
+      },
+      {
+        "id": "kc",
+        "name": "Kansas City Royals",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "AL Central",
+        "division_rank": 3
+      },
+      {
+        "id": "det",
+        "name": "Detroit Tigers",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "AL Central",
+        "division_rank": 4
+      },
+      {
+        "id": "chw",
+        "name": "Chicago White Sox",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "AL Central",
+        "division_rank": 5
+      },
+      {
+        "id": "hou",
+        "name": "Houston Astros",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "AL West",
+        "division_rank": 1
+      },
+      {
+        "id": "sea",
+        "name": "Seattle Mariners",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "AL West",
+        "division_rank": 2
+      },
+      {
+        "id": "tex",
+        "name": "Texas Rangers",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "AL West",
+        "division_rank": 3
+      },
+      {
+        "id": "laa",
+        "name": "Los Angeles Angels",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "AL West",
+        "division_rank": 4
+      },
+      {
+        "id": "ath",
+        "name": "Athletics",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "AL West",
+        "division_rank": 5
+      },
+      {
+        "id": "phi",
+        "name": "Philadelphia Phillies",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "NL East",
+        "division_rank": 1
+      },
+      {
+        "id": "atl",
+        "name": "Atlanta Braves",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "NL East",
+        "division_rank": 2
+      },
+      {
+        "id": "nym",
+        "name": "New York Mets",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "NL East",
+        "division_rank": 3
+      },
+      {
+        "id": "mia",
+        "name": "Miami Marlins",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "NL East",
+        "division_rank": 4
+      },
+      {
+        "id": "wsh",
+        "name": "Washington Nationals",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "NL East",
+        "division_rank": 5
+      },
+      {
+        "id": "mil",
+        "name": "Milwaukee Brewers",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "NL Central",
+        "division_rank": 1
+      },
+      {
+        "id": "chc",
+        "name": "Chicago Cubs",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "NL Central",
+        "division_rank": 2
+      },
+      {
+        "id": "stl",
+        "name": "St. Louis Cardinals",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "NL Central",
+        "division_rank": 3
+      },
+      {
+        "id": "cin",
+        "name": "Cincinnati Reds",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "NL Central",
+        "division_rank": 4
+      },
+      {
+        "id": "pit",
+        "name": "Pittsburgh Pirates",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "NL Central",
+        "division_rank": 5
+      },
+      {
+        "id": "lad",
+        "name": "Los Angeles Dodgers",
+        "wins": 95,
+        "losses": 67,
+        "ties": 0,
+        "pct": 0.586,
+        "division": "NL West",
+        "division_rank": 1
+      },
+      {
+        "id": "sd",
+        "name": "San Diego Padres",
+        "wins": 88,
+        "losses": 74,
+        "ties": 0,
+        "pct": 0.543,
+        "division": "NL West",
+        "division_rank": 2
+      },
+      {
+        "id": "ari",
+        "name": "Arizona Diamondbacks",
+        "wins": 83,
+        "losses": 79,
+        "ties": 0,
+        "pct": 0.512,
+        "division": "NL West",
+        "division_rank": 3
+      },
+      {
+        "id": "sf",
+        "name": "San Francisco Giants",
+        "wins": 76,
+        "losses": 86,
+        "ties": 0,
+        "pct": 0.469,
+        "division": "NL West",
+        "division_rank": 4
+      },
+      {
+        "id": "col",
+        "name": "Colorado Rockies",
+        "wins": 68,
+        "losses": 94,
+        "ties": 0,
+        "pct": 0.42,
+        "division": "NL West",
+        "division_rank": 5
+      }
+    ]
+  }
+}
