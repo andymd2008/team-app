@@ -1,12 +1,15 @@
 """Standings data: ESPN fetch with a 10-minute cache and a sample-data fallback."""
 
 import json
+import logging
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import httpx
+
+logger = logging.getLogger(__name__)
 
 LEAGUES = ["nba", "nfl", "mlb"]
 
@@ -19,18 +22,21 @@ _ESPN_PATHS = {
 _ESPN_URL = "https://site.api.espn.com/apis/v2/sports/{path}/standings?level=3"
 
 CACHE_TTL_SECONDS = 600  # 10 minutes
+# Sample data is cached briefly so a short ESPN outage does not pin stale
+# fallback data for a full 10 minutes.
+FALLBACK_TTL_SECONDS = 60
 
 _REPO_ROOT = Path(__file__).resolve().parents[2]
 SAMPLE_FILE = _REPO_ROOT / "data" / "sample_standings.json"
 
-# league -> (fetched_at_monotonic, response_payload)
+# league -> (expires_at_monotonic, response_payload)
 _cache: dict[str, tuple[float, dict[str, Any]]] = {}
 
 
 def get_standings(league: str) -> dict[str, Any]:
     """Return the API-contract payload for a league, cached for 10 minutes."""
     cached = _cache.get(league)
-    if cached is not None and time.monotonic() - cached[0] < CACHE_TTL_SECONDS:
+    if cached is not None and time.monotonic() < cached[0]:
         return cached[1]
 
     try:
@@ -39,10 +45,13 @@ def get_standings(league: str) -> dict[str, Any]:
             "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "teams": _parse_espn(_fetch_espn(league)),
         }
-    except Exception:
+        ttl = CACHE_TTL_SECONDS
+    except Exception as exc:
+        logger.warning("ESPN standings fetch failed for %s; serving sample data: %s", league, exc)
         payload = _load_sample(league)
+        ttl = FALLBACK_TTL_SECONDS
 
-    _cache[league] = (time.monotonic(), payload)
+    _cache[league] = (time.monotonic() + ttl, payload)
     return payload
 
 

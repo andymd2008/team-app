@@ -3,6 +3,8 @@
 No network: ESPN fetches are monkeypatched everywhere.
 """
 
+import time
+
 import pytest
 from fastapi.testclient import TestClient
 
@@ -135,10 +137,41 @@ def test_results_cached_for_ten_minutes(monkeypatch):
     assert calls == ["nba"], "second request within TTL must hit the cache"
 
     # Simulate the TTL expiring.
-    fetched_at, payload = standings._cache["nba"]
-    standings._cache["nba"] = (fetched_at - standings.CACHE_TTL_SECONDS - 1, payload)
+    expires_at, payload = standings._cache["nba"]
+    standings._cache["nba"] = (time.monotonic() - 1, payload)
     client.get("/api/standings/nba")
     assert calls == ["nba", "nba"]
+
+
+def test_fallback_cached_shorter_than_live(monkeypatch, espn_down):
+    client.get("/api/standings/nba")
+    expires_at, _ = standings._cache["nba"]
+    remaining = expires_at - time.monotonic()
+    assert remaining <= standings.FALLBACK_TTL_SECONDS + 1
+
+    standings._cache.clear()
+    monkeypatch.setattr(standings, "_fetch_espn", lambda league: {})
+    monkeypatch.setattr(standings, "_parse_espn", lambda data: [{"pct": 0.5}])
+    client.get("/api/standings/nba")
+    expires_at, _ = standings._cache["nba"]
+    remaining = expires_at - time.monotonic()
+    assert remaining > standings.FALLBACK_TTL_SECONDS + 1
+    assert remaining <= standings.CACHE_TTL_SECONDS + 1
+
+
+def test_trailing_slash_redirects_api_routes(espn_down):
+    r = client.get("/health/", follow_redirects=False)
+    assert r.status_code == 307
+    assert r.headers["location"].endswith("/health")
+    assert client.get("/health/").json() == {"status": "ok"}
+
+    r = client.get("/api/standings/nba/")
+    assert r.status_code == 200
+    assert r.json()["league"] == "nba"
+
+
+def test_trailing_slash_unknown_path_still_404():
+    assert client.get("/no-such-page/").status_code == 404
 
 
 def test_frontend_mounted_at_root():
