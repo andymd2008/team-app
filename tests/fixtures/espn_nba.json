@@ -1,0 +1,777 @@
+{
+ "name": "National Basketball Association",
+ "children": [
+  {
+   "name": "Eastern Conference",
+   "children": [
+    {
+     "name": "Atlantic",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "BKN",
+         "displayName": "Brooklyn Nets"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 13.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.3181818
+         },
+         {
+          "name": "wins",
+          "value": 7.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "TOR",
+         "displayName": "Toronto Raptors"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 13.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 9.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.4090909
+         },
+         {
+          "name": "wins",
+          "value": 9.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "NY",
+         "displayName": "New York Knicks"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 11.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 7.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.5217391
+         },
+         {
+          "name": "wins",
+          "value": 12.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "BOS",
+         "displayName": "Boston Celtics"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 2.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.65217394
+         },
+         {
+          "name": "wins",
+          "value": 15.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "PHI",
+         "displayName": "Philadelphia 76ers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 6.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 1.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.75
+         },
+         {
+          "name": "wins",
+          "value": 18.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Central",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "MIL",
+         "displayName": "Milwaukee Bucks"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 19.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 15.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.20833333
+         },
+         {
+          "name": "wins",
+          "value": 5.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "CHI",
+         "displayName": "Chicago Bulls"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 14.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 11.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.36363637
+         },
+         {
+          "name": "wins",
+          "value": 8.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "IND",
+         "displayName": "Indiana Pacers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 14.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 10.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.39130434
+         },
+         {
+          "name": "wins",
+          "value": 9.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "CLE",
+         "displayName": "Cleveland Cavaliers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 13.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 8.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.4347826
+         },
+         {
+          "name": "wins",
+          "value": 10.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "DET",
+         "displayName": "Detroit Pistons"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 4.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.6363636
+         },
+         {
+          "name": "wins",
+          "value": 14.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Southeast",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "CHA",
+         "displayName": "Charlotte Hornets"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 16.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 14.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.23809524
+         },
+         {
+          "name": "wins",
+          "value": 5.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "WSH",
+         "displayName": "Washington Wizards"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 12.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.3478261
+         },
+         {
+          "name": "wins",
+          "value": 8.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "ORL",
+         "displayName": "Orlando Magic"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 6.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.52380955
+         },
+         {
+          "name": "wins",
+          "value": 11.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "MIA",
+         "displayName": "Miami Heat"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 3.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.6363636
+         },
+         {
+          "name": "wins",
+          "value": 14.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "ATL",
+         "displayName": "Atlanta Hawks"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 5.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.6363636
+         },
+         {
+          "name": "wins",
+          "value": 14.0
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Western Conference",
+   "children": [
+    {
+     "name": "Northwest",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "UTAH",
+         "displayName": "Utah Jazz"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 18.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 13.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.25
+         },
+         {
+          "name": "wins",
+          "value": 6.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "OKC",
+         "displayName": "Oklahoma City Thunder"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 12.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 10.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.47826087
+         },
+         {
+          "name": "wins",
+          "value": 11.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "DEN",
+         "displayName": "Denver Nuggets"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 7.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.5714286
+         },
+         {
+          "name": "wins",
+          "value": 12.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "POR",
+         "displayName": "Portland Trail Blazers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 6.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.65217394
+         },
+         {
+          "name": "wins",
+          "value": 15.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "MIN",
+         "displayName": "Minnesota Timberwolves"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 6.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 4.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.75
+         },
+         {
+          "name": "wins",
+          "value": 18.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pacific",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "SAC",
+         "displayName": "Sacramento Kings"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 20.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 15.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.09090909
+         },
+         {
+          "name": "wins",
+          "value": 2.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "LAC",
+         "displayName": "LA Clippers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 17.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 14.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.22727273
+         },
+         {
+          "name": "wins",
+          "value": 5.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "PHX",
+         "displayName": "Phoenix Suns"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 12.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 11.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.45454547
+         },
+         {
+          "name": "wins",
+          "value": 10.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "GS",
+         "displayName": "Golden State Warriors"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 9.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "value": 12.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "LAL",
+         "displayName": "Los Angeles Lakers"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 3.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.7826087
+         },
+         {
+          "name": "wins",
+          "value": 18.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Southwest",
+     "standings": {
+      "entries": [
+       {
+        "team": {
+         "abbreviation": "NO",
+         "displayName": "New Orleans Pelicans"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 17.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 12.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.29166666
+         },
+         {
+          "name": "wins",
+          "value": 7.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "DAL",
+         "displayName": "Dallas Mavericks"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 8.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "value": 12.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "MEM",
+         "displayName": "Memphis Grizzlies"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 5.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.6666667
+         },
+         {
+          "name": "wins",
+          "value": 16.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "HOU",
+         "displayName": "Houston Rockets"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 2.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.7826087
+         },
+         {
+          "name": "wins",
+          "value": 18.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "abbreviation": "SA",
+         "displayName": "San Antonio Spurs"
+        },
+        "stats": [
+         {
+          "name": "losses",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "value": 1.0
+         },
+         {
+          "name": "winPercent",
+          "value": 0.7916667
+         },
+         {
+          "name": "wins",
+          "value": 19.0
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
